@@ -7,10 +7,6 @@ API REST v3 de [OpenAQ](https://docs.openaq.org) para navegar jerárquicamente:
 Ubicaciones  →  Sensores de una ubicación  →  Mediciones de un sensor
 ```
 
-## Demo / capturas
-
-_Agregar aquí el enlace al deploy (Vercel/Netlify) si aplica._
-
 ## Tecnologías
 
 - React 19 + Vite
